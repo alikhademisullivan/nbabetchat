@@ -1,0 +1,5 @@
+.env
+data/nba.db
+data/nicknames.json
+__pycache__/
+*.pyc
